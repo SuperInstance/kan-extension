@@ -6,4 +6,9 @@ repository = "https://github.com/SuperInstance/kan-extension"
 license = "MIT"
 edition = "2021"
 
+homepage = "https://github.com/SuperInstance/kan-extension"
+documentation = "https://docs.rs/kan-extension"
+readme = "README.md"
+keywords = ["kan", "extension", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
